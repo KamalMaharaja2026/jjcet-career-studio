@@ -1,4 +1,4 @@
-# JJCT Career Studio
+# JJCET Career Studio
 
 A static prototype landing page for an AI-assisted resume/ATS review tool for J.J. College of Engineering and Technology (Trichy).
 
